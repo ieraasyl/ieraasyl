@@ -1,28 +1,32 @@
-# Yerassyl Auyeskhan
+# Hi, I'm Yerassyl
 
-Computer Science student at Nazarbayev University building full-stack products around identity, education, and cloud infrastructure.
+3rd-year CS student at Nazarbayev University, based in Astana. I mostly build
+web apps (React, Hono, Cloudflare Workers) and lately some Rust.
 
-- Research Assistant at HRI Lab, leading frontend and cross-platform integration for April Hub across a 45+ page SvelteKit platform, Flutter app, and Django/FastAPI services with Keycloak-backed access control.
-- Former Software Developer at ACM@NU, where I shipped five event platforms serving 3,000+ participants and architected the reusable HackNU/26 registration stack.
-- Led the React 19/TanStack frontend rewrite of nuspace, an open-source campus superapp used by 3,000+ students.
+Currently at [Novators.kz](https://novators.kz).
 
-## Featured work
+### Recent
 
-| Project | What I built |
-| --- | --- |
-| [HackNU/26](https://github.com/ieraasyl/hacknu-2026) | Cloudflare Workers registration platform for 720+ participants and 250+ teams, with OAuth/OTP, team management, admin tooling, and a trilingual interface. |
-| [Mentoria Hub](https://github.com/ieraasyl/mentoria-hub) | Full-stack EdTech platform with D1, Better Auth/RBAC, LMS workflows, personalized recommendations, and scheduled reminders. |
-| [fastapi-blog](https://github.com/ieraasyl/fastapi-blog) | FastAPI and PostgreSQL application with JWT/Argon2 auth, AWS S3 uploads, Alembic migrations, and pytest coverage. |
-| [nuspace](https://github.com/ieraasyl/nuspace) | Ground-up React 19/Vite frontend rewrite with typed OpenAPI integration, course planning, degree audit, SGotinish, authoring workflows, and direct-to-GCS media uploads. |
+- [wvd](https://github.com/ieraasyl/wvd): a terminal browser for your local
+  movies and shows. Search, play in mpv, resume where you left off.
+  `brew install ieraasyl/tap/wvd`
+- [handbook](https://handbook.ieraasyl.workers.dev): NU's academic calendars,
+  degree requirements, and a searchable grade distribution archive, in one place.
+- [nu-room-finder](https://github.com/ieraasyl/nu-room-finder): browser extension
+  that finds free rooms on the NU portal so you don't click through them one by one.
+- [HackNU/26](https://hacknu.nuacm.kz) ([code](https://github.com/nu-acm/hacknu-2026)):
+  registration platform for one of Central Asia's largest student hackathons.
+  Handled 1,000+ sign-ups, from team formation to on-site check-in.
 
-## Engineering toolkit
+### Hackathons
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **Frontend:** React, Vite, TanStack Router/Query, Svelte/SvelteKit, Next.js, TanStack Start
-- **Backend and data:** FastAPI, Hono, PostgreSQL, SQLite/D1, Drizzle ORM
-- **Identity and security:** Keycloak, Better Auth, OAuth 2.0, JWT, RBAC
-- **Cloud and delivery:** Cloudflare Workers, AWS S3, Docker, Linux, GitHub Actions, pytest, Vitest
+- [mmptici](https://github.com/ieraasyl/mmptici): scores support chats against a
+  checklist, cites the transcript for every score, and handles appeals. Built for
+  Freedom Broker's case at DataChallenge 26.
+- [criperi](https://github.com/ieraasyl/criperi): flags cashier violations in
+  CCTV footage, with timestamps, evidence frames, and the relevant legal norm for
+  each one. Built for ForteBank's case at Datathon 26.
 
-## Contact
+### Find me
 
-[LinkedIn](https://linkedin.com/in/ieraasyl) · [Email](mailto:erasylau2005@gmail.com) · [Telegram](https://t.me/ieraasyl)
+[LinkedIn](https://linkedin.com/in/ieraasyl) / [Telegram](https://t.me/ieraasyl) / erasylau2005@gmail.com
